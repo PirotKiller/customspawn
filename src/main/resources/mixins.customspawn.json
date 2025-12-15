@@ -1,0 +1,13 @@
+{
+    "required": true,
+    "minVersion": "0.8",
+    "package": "me.PirotKiller.customspawn.mixin",
+    "compatibilityLevel": "JAVA_17",
+    "mixins": [
+        "IronGolemMixin",
+        "IronGolemAttributesMixin"
+    ],
+    "injectors": {
+        "defaultRequire": 1
+    }
+}
